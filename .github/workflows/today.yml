@@ -1,16 +1,17 @@
 name: "Load Today's Light!"
 
 on:
-  # Run once per day at 00:15 UTC
   schedule:
-    - cron: '15 0 * * *'
+    - cron: '0 1 * * *'
+      timezone: 'Africa/Windhoek'
+  workflow_dispatch:
 
 jobs:
   load-todays-light:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
 
     steps:
-      - name: Setup gitHub User Details
+      - name: Set up Git identity, signing, and SSH
         uses: octoleo/git-user@v2
         with:
           gpg-key: ${{ secrets.GPG_KEY }}
@@ -20,12 +21,9 @@ jobs:
           git-user: ${{ secrets.GIT_USER }}
           git-email: ${{ secrets.GIT_EMAIL }}
 
-      - name: Clone Daily Light Repository
-        run: |
-          /bin/git clone git@github.com:trueChristian/daily-light.git daily_light
+      - name: Clone Daily Light repository
+        run: git clone --depth 1 git@github.com:trueChristian/daily-light.git daily_light
 
-      - name: Build Today’s Light
-        run: |
-          cd daily_light
-          /bin/bash ./src/today.sh
-
+      - name: Build and publish today's light
+        working-directory: daily_light
+        run: bash -e ./src/today.sh
