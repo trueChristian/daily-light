@@ -1,9 +1,6 @@
 name: "Load Today's Light!"
 
 on:
-  schedule:
-    - cron: '0 1 * * *'
-      timezone: 'Africa/Windhoek'
   workflow_dispatch:
 
 jobs:
