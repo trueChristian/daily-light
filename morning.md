@@ -1,11 +1,13 @@
 **Morning**
 
-**Let us come boldly unto the throne of grace that we may obtain mercy, and find grace to help in time of need.**
+**He hath chosen us in Him before the foundation of the world.**
  
-Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus. -- Ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father.
+That we should be holy and without blame before him in love.
  
-I said not unto the seed of Jacob, Seek ye me in vain. -- Having therefore, ... boldness to enter into the holiest by the blood of Jesus, by a new and living way, which he hath consecrated for us, through the veil, that is to say, his flesh; and having an high priest over the house of God; let us draw near with a true heart in full assurance of faith, having our hearts sprinkled from an evil conscience, and our bodies washed with pure water. -- We may boldly say, The Lord is my helper, and I will not fear what man shall do unto me.  
+God hath from the beginning chosen you to salvation through sanctification of the Spirit and belief of the truth: whereunto he called you, ... to the obtaining of the glory of our Lord Jesus Christ. -- Whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren. Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified. -- Elect according to the foreknowledge of God the Father, through sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ.
+ 
+A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you a heart of flesh. -- God hath not called us unto uncleanness, but unto holiness.  
 
-**Heb 4:16; Phl 4:6,7; Rom 8:15; Isa 45:19; Heb 10:19,22; Heb 13:6**
+**Eph 1:4; Eph 1:4; 2 Thes 2:13,14; Rom 8:29,30; 1 Pet 1:2; Eze 36:26; 1 Thes 4:7**
 
-[Friday 18-December, 2026](https://t.me/daily_light)
+[Sunday 20-December, 2026](https://t.me/daily_light)

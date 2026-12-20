@@ -1,13 +1,17 @@
 **Evening**
 
-**Ye shall know the truth, and the truth shall make you free.**
+**If the Lord would make windows in heaven might this thing be?**
  
-Where the Spirit of the Lord is, there is liberty. -- The law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death. -- If the Son ... shall make you free, ye shall be free indeed.
+Have faith in God. -- Without faith it is impossible to please God. -- With God all things are possible.
  
-Brethren, we are not children of the bondwoman, but of the free. -- Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified.
+Is my hand shortened at all, that it cannot redeem? or have I no power to deliver?
  
-Whoso looketh into the perfect law of liberty, and continueth therein, he being not a forgetful hearer, but a doer of the work, this man shall be blessed in his deed. -- Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.  
+My thoughts are not your thoughts, neither are your ways my ways, saith the LORD. For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts. -- Prove me now herewith, saith the LORD of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it.
+ 
+Behold, the LORD's hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear. -- LORD, it is nothing with thee to help, whether with many or with them that have no power.
+ 
+We should not trust in ourselves, but in God which raiseth the dead.  
 
-**John 8:32; 2 Cor 3:17; Rom 8:2; John 8:36; Gal 4:31; Gal 2:16; Jas 1:25; Gal 5:1**
+**2 Kgs 7:2; Mark 11:22; Heb 11:6; Matt 19:26; Isa 50:2; Isa 55:8,9; Mal 3:10; Isa 59:1; 2 Chr 14:11; 2 Cor 1:9**
 
-[Friday 18-December, 2026](https://t.me/daily_light)
+[Sunday 20-December, 2026](https://t.me/daily_light)
